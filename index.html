@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GitHub Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>DevDash</h2>
+      <p>GitHub Analyzer</p>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+
+      <div class="topbar">
+        <input type="text" id="username" placeholder="Search GitHub username..." />
+        <button onclick="getUser()">Search</button>
+      </div>
+
+      <div id="loading" class="hidden">
+        <div class="spinner"></div>
+      </div>
+
+      <div id="error" class="hidden"></div>
+
+      <div class="grid">
+        <div id="profile" class="card hidden"></div>
+        <div id="repos" class="card hidden"></div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
